@@ -1,0 +1,12 @@
+{
+  "name": "logo-processor",
+  "version": "1.0.0",
+  "description": "Image processing helper to crop logo and make black background transparent",
+  "scripts": {
+    "process-logo": "node process-logo.js"
+  },
+  "dependencies": {
+    "sharp": "^0.32.0",
+    "minimist": "^1.2.8"
+  }
+}
